@@ -1,0 +1,20 @@
+Customer Name: John Doe
+Policy Number: POL12345
+Claim ID: CLM78901
+Date of Incident: 12 January 2024
+Claim Type: Vehicle Damage
+Claim Amount: Rs. 48,500
+
+Vehicle Details:
+Car Model: Honda City
+Registration Number: KL-07-AB-1234
+
+Description:
+The insured vehicle was stationary at a traffic signal when it was hit from behind
+by another car at moderate speed. The rear bumper, boot door, and tail lights were
+damaged. No injuries were reported. The incident occurred during evening hours
+in moderate traffic conditions.
+
+Additional Notes:
+The vehicle was inspected by the authorized service center. Repair estimation
+was provided within two working days.

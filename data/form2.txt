@@ -1,0 +1,16 @@
+Customer Name: Jane Smith
+Policy Number: POL54321
+Claim ID: CLM98765
+Date of Incident: 15 March 2024
+Claim Type: Theft
+Claim Amount: Rs. 25,000
+
+Vehicle Details:
+Car Model: Toyota Corolla
+Registration Number: KA-05-CD-6789
+
+Description:
+The vehicle was parked overnight in a residential area when valuables were stolen from the glove compartment. The window was smashed, and no injuries were reported. The incident occurred during nighttime in a low-traffic zone.
+
+Additional Notes:
+Police report filed. Insurance adjuster inspected the vehicle. Theft claim processed within one week.
